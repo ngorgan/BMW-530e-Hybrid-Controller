@@ -21,7 +21,7 @@ The prototype has been used in Bucharest ride-hailing traffic. The design target
 - [Hardware design](hardware/README.md) – KiCad 4.2 files and historical BOM reference.
 - [Vehicle communication and algorithm](docs/architecture.md).
 - [Review and validation status](docs/validation.md).
-- [Draft license](LICENSE) – permitted use includes taxi and ride-hailing; commercialization of the module/project is excluded.
+- [License](LICENSE) – permitted use includes taxi and ride-hailing; commercialization of the module/project is excluded.
 
 ## Status and safety
 

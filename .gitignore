@@ -13,3 +13,6 @@ __pycache__/
 
 # Local build and audit outputs
 firmware/build-public/
+
+# Private OTA signing keys
+*private_key*.hex
