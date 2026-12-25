@@ -1,0 +1,41 @@
+diff --git a/configs/defconfig.esp32c6 b/configs/defconfig.esp32c6
+--- a/configs/defconfig.esp32c6
++++ b/configs/defconfig.esp32c6
+@@ -61,3 +61,11 @@
+ CONFIG_ZB_ZED=y
+ CONFIG_ZB_RADIO_NATIVE=y
+ # end of Zigbee
++
++CONFIG_GPTIMER_ISR_HANDLER_IN_IRAM=y
++CONFIG_GPTIMER_CTRL_FUNC_IN_IRAM=y
++CONFIG_GPTIMER_ISR_CACHE_SAFE=y
++
++CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
++CONFIG_PARTITION_TABLE_CUSTOM=y
++CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_bmw_sdk.csv"
+diff --git a/tools/install-arduino.sh b/tools/install-arduino.sh
+index 15a000d..e4ad047 100755
+--- a/tools/install-arduino.sh
++++ b/tools/install-arduino.sh
+@@ -24,7 +24,6 @@ fi
+ if [ "$AR_SOURCE_BRANCH" ]; then
+        echo "AR_SOURCE_BRANCH='$AR_SOURCE_BRANCH'"
+        git -C "$AR_COMPS/arduino" fetch --all && \
+-       git -C "$AR_COMPS/arduino" checkout -B "$AR_SOURCE_BRANCH" origin/"$AR_SOURCE_BRANCH" && \
+-       git -C "$AR_COMPS/arduino" pull --ff-only
++    git -C "$AR_COMPS/arduino" checkout --detach "refs/tags/$AR_SOURCE_BRANCH"
+ fi
+ if [ $? -ne 0 ]; then exit 1; fi
+diff --git a/tools/install-esp-idf.sh b/tools/install-esp-idf.sh
+index fb8e81a..f8917ac 100755
+--- a/tools/install-esp-idf.sh
++++ b/tools/install-esp-idf.sh
+@@ -40,7 +40,7 @@ fi
+ if [ ! -x $idf_was_installed ] || [ ! -x $commit_predefined ]; then
+        git -C $IDF_PATH submodule update --init --recursive
+        echo "Installing ESP-IDF..."
+-       $IDF_PATH/install.sh > /dev/null
++       $IDF_PATH/install.sh esp32c6
+        export IDF_COMMIT=$(git -C "$IDF_PATH" rev-parse --short HEAD)
+        export IDF_BRANCH=$(git -C "$IDF_PATH" symbolic-ref --short HEAD || git -C "$IDF_PATH" tag --points-at HEAD)
+ 

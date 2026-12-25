@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "BMW_Custom")(type "Legacy")(uri "${KIPRJMOD}/BMW_Custom.lib")(options "")(descr "BMW controller custom symbols"))
+)

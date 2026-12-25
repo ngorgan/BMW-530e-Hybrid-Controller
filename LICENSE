@@ -1,0 +1,31 @@
+DRAFT — BMW 530e Hybrid Controller Source-Available License
+Copyright (c) 2026 ngorgan
+
+This draft is subject to the author's review before publication.
+
+Permission is granted to obtain, study, copy, modify, build for one's own use,
+use, and redistribute the author's original project materials without charge,
+provided that this notice and these terms accompany every copy and modified
+version, and modifications are clearly identified.
+
+Personal vehicle operation and operation of one's own or one's employer's
+vehicle for taxi or ride-hailing work are permitted. Payment for transportation
+services is not, by itself, commercialization of the project. Commissioning
+ordinary PCB fabrication, purchasing components and ordinary vehicle repair
+for one's own permitted use is also allowed.
+
+Without separate written permission from the author, no person may sell,
+lease, license for a fee, or otherwise commercialize the project materials,
+firmware, derivatives, assembled modules or kits based on this project, or
+sell installation, adaptation or support services for this project as a
+commercial offering. Ordinary public redistribution without charge is permitted.
+
+These terms apply only to original contributions owned by the author. External
+libraries, dependencies, third-party designs and trademarks remain subject to
+their respective terms and rights. No rights to BMW trademarks are granted.
+
+The materials are provided as is, without warranties of any kind, to the
+extent permitted by applicable law. No representation of vehicle compatibility,
+fitness for road use, conformity or safety is made. Users are responsible for
+independent evaluation, applicable approvals and safe operation. Nothing in
+this notice excludes or limits liability where legally prohibited.

@@ -1,0 +1,15 @@
+*.bin
+*.elf
+*.map
+*.pem
+*.key
+*.sqlite*
+config.json
+.env
+__pycache__/
+*.kicad_prl
+*.lck
+.history/
+
+# Local build and audit outputs
+firmware/build-public/

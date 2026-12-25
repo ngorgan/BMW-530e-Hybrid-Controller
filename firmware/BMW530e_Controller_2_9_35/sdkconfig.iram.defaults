@@ -1,0 +1,3 @@
+# Apply to ESP-IDF/Arduino SDK build, not as sketch -D flags.
+CONFIG_GPTIMER_CTRL_FUNC_IN_IRAM=y
+CONFIG_GPTIMER_ISR_IRAM_SAFE=y

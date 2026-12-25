@@ -1,0 +1,10 @@
+(version 1)
+
+# USB-C GCT USB4105-GF-A:
+# The official/mechanical footprint geometry places the two locating NPTH holes
+# 0.1944 mm from the adjacent J4 GND pads. Keep the global 0.25 mm rule intact
+# everywhere else and allow 0.19 mm only when BOTH checked objects belong to J4.
+(rule "J4_USB4105_internal_hole_clearance"
+    (condition "A.Reference == 'J4' && B.Reference == 'J4'")
+    (constraint hole_clearance (min 0.19mm))
+)
